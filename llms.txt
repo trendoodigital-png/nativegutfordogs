@@ -1,0 +1,28 @@
+# NativeGut Dog Owner's Guide
+
+> Owner-focused, independent guide to NativeGut, a digestive wellness supplement for dogs. Affiliate-funded; not the manufacturer or retailer. Facts checked 29 November 2026.
+
+## Key facts
+- Given as a scoop mixed into dog food; 30 scoops per jar, amount per the label.
+- Allergens not confirmed because the official label image could not be read.
+- Ordered online from the official website; not found in pet stores.
+- We couldn't find any clinical trial on this exact finished product.
+- The vendor's two policy pages disagree on whether returned bottles must be unused.
+- Prices per order page: 1 Bottle (Starter) $69/bottle, total $69 ($9.99 shipping, per the vendor), 6 Bottles (Stock Up) $39/bottle, total $234 (Free shipping + both bonus ebooks), 3 Bottles (Routine) $59/bottle, total $177 (Free shipping + 1 bonus ebook)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://nativegutfordogs.vercel.app/): overview and product information
+- [Benefits](https://nativegutfordogs.vercel.app/#benefits)
+- [How It Works](https://nativegutfordogs.vercel.app/#how-it-works)
+- [Ingredients](https://nativegutfordogs.vercel.app/#ingredients)
+- [Pricing](https://nativegutfordogs.vercel.app/#pricing)
+- [FAQ](https://nativegutfordogs.vercel.app/#faqs)
+- [Sources](https://nativegutfordogs.vercel.app/#sources): educational resources
+- [Privacy Policy](https://nativegutfordogs.vercel.app/privacy-policy/)
+- [Terms of Use](https://nativegutfordogs.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://nativegutfordogs.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://nativegutfordogs.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://nativegutfordogs.vercel.app/shipping-policy/)
+- [Refund Policy](https://nativegutfordogs.vercel.app/refund-policy/)
